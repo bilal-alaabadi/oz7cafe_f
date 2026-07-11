@@ -1,6 +1,6 @@
 
 // export const getBaseUrl = () => {
-//     return 'https://chimatcha-b.vercel.app';//رابط الباك اند بدل 5000 رجع
+//     return 'http://localhost:5173';//رابط الباك اند بدل 5000 رجع
 // } 
 
 export const getBaseUrl = () => {
